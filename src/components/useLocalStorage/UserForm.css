@@ -1,0 +1,16 @@
+.user-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.user-input {
+  max-width: 400px;
+  text-align: center;
+}
+
+.greeting {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #28a745;
+}

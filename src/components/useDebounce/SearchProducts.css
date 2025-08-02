@@ -1,0 +1,21 @@
+.search-container {
+  width: 100%;
+}
+
+.search-input {
+  max-width: 500px;
+  margin: 0 auto;
+  display: block;
+}
+
+.searching-indicator {
+  text-align: center;
+  margin-top: 15px;
+  color: #888;
+}
+
+.results-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 15px;
+}

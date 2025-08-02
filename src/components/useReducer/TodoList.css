@@ -1,0 +1,84 @@
+.todo-app {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  flex-grow: 1;
+  margin-bottom: 0;
+}
+
+.todo-priority {
+  flex-basis: 120px;
+  margin-bottom: 0;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  transition: background-color 0.2s;
+}
+
+.todo-item.complete {
+  background-color: #e9f7ef;
+}
+
+.todo-item.complete .todo-name {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.priority-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.priority-high {
+  background-color: #dc3545;
+}
+.priority-medium {
+  background-color: #ffc107;
+}
+.priority-low {
+  background-color: #0dcaf0;
+}
+
+.todo-name {
+  flex-grow: 1;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.toggle-btn {
+  background-color: #198754;
+}
+.toggle-btn:hover {
+  background-color: #157347;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+}
+.delete-btn:hover {
+  background-color: #bb2d3b;
+}
